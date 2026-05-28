@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Product Review</title>
+<style>
+body{
+    font-family: Georgia, serif;
+    background:white;
+    display:flex;
+    justify-content:center;
+    margin:20px;
+}
+
+fieldset{
+    width:900px;
+    padding:30px;
+    border:2px solid #999;
+}
+
+legend{
+    font-size:28px;
+    font-weight:bold;
+    text-align:center;
+    padding:0 15px;
+}
+
+label{
+    font-weight:bold;
+    font-size:18px;
+}
+
+.req{
+    color:red;
+}
+
+input[type=text], input[type=email]{
+    width:320px;
+    height:28px;
+    border:1px solid #bbb;
+}
+
+.name-row{
+    display:flex;
+    gap:20px;
+}
+
+.small{
+    font-size:14px;
+}
+
+.star{
+    color:#d4a373;
+    font-size:30px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+}
+
+th{
+    font-size:14px;
+    text-align:center;
+    padding:8px;
+}
+
+td{
+    background:#f2f2f2;
+    padding:12px;
+    text-align:center;
+}
+
+td:first-child{
+    text-align:left;
+    width:250px;
+}
+
+.section{
+    font-size:18px;
+    font-weight:bold;
+    margin-top:20px;
+}
+</style>
+</head>
+<body>
+
+<fieldset>
+<legend>PRODUCT REVIEW</legend>
+
+<label>Name <span class="req">*</span></label><br><br>
+<div class="name-row">
+<div>
+<input type="text"><br>
+<span class="small">First</span>
+</div>
+
+<div>
+<input type="text"><br>
+<span class="small">Last</span>
+</div>
+</div>
+
+<br>
+
+<label>Email <span class="req">*</span></label><br><br>
+<input type="email">
+
+<br><br>
+
+<label>Your Experience <span class="req">*</span></label><br><br>
+<div class="star">★ ★ ★ ★ ★</div>
+<p>Overall, how would you rate your experience with us?</p>
+
+<div class="section">
+How satisfied are you with <span class="req">*</span>
+</div>
+
+<table>
+<tr>
+<th></th>
+<th>Very Unsatisfied</th>
+<th>Unsatisfied</th>
+<th>Neutral</th>
+<th>Satisfied</th>
+<th>Very Satisfied</th>
+</tr>
+
+<tr>
+<td>Purchase</td>
+<td><input type="radio" name="purchase"></td>
+<td><input type="radio" name="purchase"></td>
+<td><input type="radio" name="purchase"></td>
+<td><input type="radio" name="purchase"></td>
+<td><input type="radio" name="purchase"></td>
+</tr>
+
+<tr>
+<td>Service</td>
+<td><input type="radio" name="service"></td>
+<td><input type="radio" name="service"></td>
+<td><input type="radio" name="service"></td>
+<td><input type="radio" name="service"></td>
+<td><input type="radio" name="service"></td>
+</tr>
+
+<tr>
+<td>Company Overall</td>
+<td><input type="radio" name="company"></td>
+<td><input type="radio" name="company"></td>
+<td><input type="radio" name="company"></td>
+<td><input type="radio" name="company"></td>
+<td><input type="radio" name="company"></td>
+</tr>
+</table>
+
+<div class="section">
+How likely are you to <span class="req">*</span>
+</div>
+
+<table>
+<tr>
+<th></th>
+<th>Very Unlikely</th>
+<th>Unlikely</th>
+<th>Neutral</th>
+<th>Likely</th>
+<th>Very Likely</th>
+</tr>
+
+<tr>
+<td>Buy from us again</td>
+<td><input type="radio" name="buy"></td>
+<td><input type="radio" name="buy"></td>
+<td><input type="radio" name="buy"></td>
+<td><input type="radio" name="buy"></td>
+<td><input type="radio" name="buy"></td>
+</tr>
+
+<tr>
+<td>Recommend our product to others</td>
+<td><input type="radio" name="product"></td>
+<td><input type="radio" name="product"></td>
+<td><input type="radio" name="product"></td>
+<td><input type="radio" name="product"></td>
+<td><input type="radio" name="product"></td>
+</tr>
+
+<tr>
+<td>Recommend our company to others</td>
+<td><input type="radio" name="recommend"></td>
+<td><input type="radio" name="recommend"></td>
+<td><input type="radio" name="recommend"></td>
+<td><input type="radio" name="recommend"></td>
+<td><input type="radio" name="recommend"></td>
+</tr>
+</table>
+
+</fieldset>
+
+</body>
+</html> -->
